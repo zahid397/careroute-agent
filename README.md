@@ -21,7 +21,7 @@
 
 | 🌐 Live Demo | 📂 GitHub | 🏆 Hackathon |
 |:---:|:---:|:---:|
-| [careroute.vercel.app](https://careroute.vercel.app) | [zahid397/CareRoute](https://github.com/zahid397/CareRoute) | [Impact Dhaka 2026](https://impactdhaka.com) |
+| [careroute.vercel.app](https://careroute-agent-main.vercel.app/) | [zahid397/CareRoute](https://github.com/zahid397/CareRoute) | [Impact Dhaka 2026](https://impactdhaka.com) |
 
 <br />
 
